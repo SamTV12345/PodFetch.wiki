@@ -12,3 +12,4 @@ PodFetch is a podcast downloading tool. It was created out of the need that Podg
 
 ### Tutorials
 
+[How to setup PodFetch with AntennaPod](https://github.com/SamTV12345/PodFetch/wiki/GPodder-API)
