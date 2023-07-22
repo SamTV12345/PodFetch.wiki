@@ -1,6 +1,6 @@
 # ⚙️ Using the GPodder API
 
-- Before moving forward please follow one of the tutorials mentioned here and here.
+- Before moving forward please follow one of the tutorials mentioned [here](https://github.com/SamTV12345/PodFetch/wiki/Setting-up-Basic-auth-and-user-management) and here.
 
 ## 👤 Create a user via the CLI
 
