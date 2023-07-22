@@ -1,0 +1,9 @@
+# PodFetch
+
+PodFetch is a podcast downloading tool. It was created out of the need that Podgrab didn't move forward and seems unmaintained till now. 
+
+
+## Supported features
+- Everything that Podgrab can do
+- GPodder sync support
+- SSO authentication with e.g. Keycloak, Google etc.
