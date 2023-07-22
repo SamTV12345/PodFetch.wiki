@@ -24,3 +24,8 @@ It may appear that the container only shows the line `debug file located at xxx`
 
 #### 2. Podcasts cannot be written to disk
 This also means your permissions are wrong. Please take a look at #1 of this FAQ
+
+
+## Third party tutorials
+
+- https://mariushosting.com/how-to-install-podfetch-on-your-synology-nas/
