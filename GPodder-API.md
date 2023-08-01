@@ -28,7 +28,11 @@ User succesfully created
 
 After that you have created a user with the username myUsername and the password: myPassword. It is enough to have him assigned to the role user. You could e.g. switch to another admin user that adds new podcasts for increased security.
 
+## 🖂 Create a user via the UI
 
+You can also generate a user using the invite function within the GUI
+
+To generate an invite, log into Podfetch → Top Right Icon → User Administration → Invites . This works on both basic auth and OIDC.
 
 ## 📱 Setting up AntennaPod
 
