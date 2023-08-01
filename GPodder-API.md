@@ -7,6 +7,7 @@
 For AntennaPod to succesfully authenticate it requires a username and password. In order to enable that we jump to the commandline. If you have PodFetch running in Docker just execute:
 
 ```bash
+docker ps #This will help you obtain the container's id and name
 docker exec -it <your-container-id> /app/podfetch users add
 ```
 After that a dialog opens up. I paste here a sample you can change username and password etc. to the values you like.
