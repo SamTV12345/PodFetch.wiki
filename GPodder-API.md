@@ -79,4 +79,5 @@ You should now see this screen. Tap on Sync now and the modal should close leavi
 You can test the settings by tapping on Sync now. After a short period the title on the navbar should change to Success #currentTimestamp
 
 
-
+5. Import the respective podcast into podcast
+Because not everybody can download/create a podcast it is necessary to also download a podcast to the server. Therefore go to the homepage and add the podcast. If the rss feeds are the same they are linked in the backend and you can listen to the podcasts from your phone or via the web and the two locations synchronize with each other.
